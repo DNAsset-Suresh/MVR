@@ -1,0 +1,44 @@
+# Environment variables (Must never be committed)
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Documentation files (keep local only, do not push to remote)
+docs/
+doc/
+documentation/
+*.pdf
+*.md
+*.mdx
+*.txt
+*.doc
+*.docx
+*.rtf
+*.odt
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.pages

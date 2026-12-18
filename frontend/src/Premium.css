@@ -1,0 +1,1400 @@
+/* ==========================================================================
+   MVR OFFICIAL WEBSITE — CORPORATE DARK NAVY & LUMINOUS GOLD GRADIENT SYSTEM
+   - Main Background: Deep Corporate Dark Navy (#070d1e / #0a1329 / #0f1c3d)
+   - Signature Gradient: Primary buttons, highlighted headings, active navigation, and important icons
+   - Clean, modern, high-contrast, professional appearance without excess noise
+   ========================================================================== */
+
+:root {
+  --mvr-navy: #070d1e;
+  --mvr-navy-alt: #0a1329;
+  --mvr-navy-surface: #0f1c3d;
+  --mvr-navy-card: #112046;
+  --mvr-navy-card-hover: #162754;
+  --mvr-navy-border: rgba(255, 255, 255, 0.08);
+  --mvr-navy-border-hover: rgba(245, 184, 0, 0.35);
+
+  --mvr-gold: #f5b800;
+  --mvr-gold-hover: #ffd043;
+  --mvr-gold-subtle: rgba(245, 184, 0, 0.12);
+  --mvr-gold-glow: rgba(245, 184, 0, 0.35);
+
+  /* The Signature Modern Accent Gradient */
+  --mvr-gradient: linear-gradient(135deg, #f5b800 0%, #ff9800 50%, #e07a00 100%);
+  --mvr-gradient-hover: linear-gradient(135deg, #ffd043 0%, #ffa726 50%, #f57c00 100%);
+  --mvr-gradient-text: linear-gradient(135deg, #ffe082 0%, #f5b800 50%, #ff9800 100%);
+  --mvr-gradient-glow: 0 4px 20px rgba(245, 184, 0, 0.35);
+}
+
+html {
+  scroll-padding-top: 105px;
+}
+
+body {
+  background-color: var(--mvr-navy);
+  color: #e2e8f0;
+}
+
+/* Base site wrapper: Dark Navy */
+.premium-site {
+  --gold-accent: #f5b800;
+  --gold-hover: #ffd043;
+  --gold-subtle: rgba(245, 184, 0, 0.12);
+  --gold-glow: rgba(245, 184, 0, 0.35);
+  --navy-deep: #070d1e;
+  --navy-hero: #0a1329;
+  --navy-surface: #0f1c3d;
+  --navy-card: #112046;
+  --font-heading: 'Outfit', sans-serif;
+  background: var(--mvr-navy);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+/* --------------------------------------------------------------------------
+   NAVBAR: Dark Navy with subtle blur & border
+   -------------------------------------------------------------------------- */
+.premium-site .navbar-header {
+  z-index: 1300;
+  background: rgba(7, 13, 30, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 0;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.premium-site .navbar-scrolled {
+  background: rgba(7, 13, 30, 0.96);
+  border-bottom: 1px solid rgba(245, 184, 0, 0.22);
+  padding: 13px 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Brand Logo with Gradient Highlight */
+.premium-site .brand-mvr-acronym {
+  background: var(--mvr-gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-shadow: none;
+}
+.premium-site .brand-mvr-first,
+.premium-site .brand-mvr-last {
+  font-size: 0.66rem;
+  letter-spacing: 0.15em;
+  color: #cbd5e1;
+}
+.premium-site .brand-mvr-divider {
+  height: 30px;
+  background: rgba(255, 255, 255, 0.15);
+}
+.premium-site .brand-logo-mvr {
+  gap: 12px;
+}
+.premium-site .mvr-brand {
+  margin-right: 10px;
+}
+
+/* Navigation Links */
+.premium-site .nav-link {
+  font-size: 0.82rem;
+  color: #cbd5e1;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  position: relative;
+  font-weight: 500;
+}
+.premium-site .nav-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* ACTIVE NAVIGATION ELEMENTS (with signature gradient!) */
+.premium-site .nav-link.active {
+  color: #070d1e !important;
+  background: var(--mvr-gradient) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 14px rgba(245, 184, 0, 0.35) !important;
+}
+.premium-site .nav-link-bookstore {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #f5b800;
+}
+.premium-site .nav-link-bookstore.active {
+  color: #070d1e !important;
+  background: var(--mvr-gradient) !important;
+}
+.premium-site .nav-book-icon {
+  display: inline-block;
+  margin-right: 4px;
+}
+
+/* Nav Action Buttons */
+.premium-site .btn-pill-nav,
+.premium-site .btn-login-nav {
+  border-radius: 6px;
+  font-size: 0.8rem;
+  padding: 10px 18px;
+  font-weight: 600;
+}
+.premium-site .btn-pill-nav {
+  color: #070d1e !important;
+  background: var(--mvr-gradient) !important;
+  border: none !important;
+  box-shadow: var(--mvr-gradient-glow) !important;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.premium-site .btn-pill-nav:hover {
+  background: var(--mvr-gradient-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(245, 184, 0, 0.45) !important;
+}
+.premium-site .btn-login-nav {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #e2e8f0;
+}
+.premium-site .btn-login-nav:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(245, 184, 0, 0.4);
+  color: #ffffff;
+}
+.premium-site .mobile-nav-drawer {
+  background: #091228;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1290;
+  max-height: calc(100dvh - 68px);
+  overflow-y: auto;
+}
+.premium-site .mobile-nav-link {
+  color: #cbd5e1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+.premium-site .mobile-nav-link.active {
+  background: var(--mvr-gradient) !important;
+  color: #070d1e !important;
+  font-weight: 700;
+}
+.premium-site :is(button, a, input, select, textarea):focus-visible {
+  outline: 3px solid #f5b800;
+  outline-offset: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   HERO SECTION: Deep Dark Navy with Subtle Cosmic Glow
+   -------------------------------------------------------------------------- */
+.mvr-premium-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: min(900px, 100svh);
+  color: #f8fafc;
+  background: radial-gradient(ellipse at 78% 41%, #152549 0%, #0d1733 35%, #070d1e 75%);
+  padding: 96px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.mvr-hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(rgba(245, 184, 0, 0.03) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(245, 184, 0, 0.03) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: linear-gradient(to right, transparent, #000);
+  pointer-events: none;
+}
+.mvr-hero-layout {
+  max-width: 1370px;
+  padding: 0 5%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 32px;
+  min-height: 550px;
+  margin-block: auto;
+}
+.mvr-hero-copy {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 24px;
+}
+.mvr-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f5b800;
+  letter-spacing: 0.18em;
+  font-size: 0.68rem;
+  font-weight: 600;
+  margin-bottom: 26px;
+  text-transform: uppercase;
+}
+.mvr-kicker > span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mvr-gradient);
+  box-shadow: 0 0 16px rgba(245, 184, 0, 0.75);
+}
+.mvr-hero-copy h1 {
+  color: #ffffff;
+  font-size: clamp(3.8rem, 5.7vw, 6.3rem);
+  font-weight: 400;
+  line-height: 1.055;
+  letter-spacing: -0.055em;
+  margin: 0;
+}
+.mvr-hero-copy h1 em {
+  font-family: 'Playfair Display', Georgia, serif;
+  background: var(--mvr-gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: -0.055em;
+}
+.mvr-hero-description {
+  font-size: 0.98rem;
+  color: #94a3b8;
+  line-height: 1.85;
+  max-width: 480px;
+  margin: 27px 0;
+}
+.mvr-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+/* PRIMARY BUTTON (with gradient!) */
+.mvr-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
+}
+.mvr-button-gold {
+  background: var(--mvr-gradient) !important;
+  color: #070d1e !important;
+  border: none !important;
+  box-shadow: var(--mvr-gradient-glow) !important;
+}
+.mvr-button-gold > span {
+  font-size: 1.25rem;
+}
+.mvr-button-gold:hover {
+  background: var(--mvr-gradient-hover) !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(245, 184, 0, 0.5) !important;
+}
+.mvr-button-outline {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+.mvr-button-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(245, 184, 0, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+.mvr-hero-language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  color: #94a3b8;
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  margin-top: 23px;
+}
+.mvr-language-line {
+  width: 21px;
+  height: 1px;
+  background: #f5b800;
+}
+.mvr-hero-language > span:last-child {
+  color: #e2e8f0;
+  font-size: 0.78rem;
+  letter-spacing: 0;
+  margin-left: 7px;
+}
+.mvr-hero-language i {
+  font-style: normal;
+  color: #64748b;
+  padding: 0 6px;
+}
+.mvr-story-link {
+  display: inline-flex;
+  gap: 18px;
+  margin-top: 34px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(245, 184, 0, 0.3);
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.mvr-story-link:hover {
+  color: #f5b800;
+  border-color: #f5b800;
+}
+
+/* Portrait Stage & Orbital Background */
+.mvr-orbital-canvas {
+  position: absolute;
+  inset: -65px -100px -20px;
+  z-index: 0;
+  pointer-events: none;
+}
+.mvr-orbital-canvas canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+/* Portrait Stage: Circular White Showcase with Gold/Yellow Border */
+.mvr-portrait-stage {
+  position: relative;
+  min-height: 475px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 32px;
+  padding-bottom: 12px;
+  perspective: 1100px;
+}
+.mvr-portrait-ambient {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(460px, 100%);
+  height: 460px;
+  transform: translate(-50%, -56%);
+  background: radial-gradient(circle at 50% 50%, rgba(245, 184, 0, 0.22), transparent 62%);
+  filter: blur(28px);
+  pointer-events: none;
+  z-index: 0;
+}
+.mvr-portrait-circle {
+  position: relative;
+  width: 390px;
+  aspect-ratio: 1 / 1;
+  max-width: 100%;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 4px solid #f5b800;
+  box-shadow:
+    0 24px 55px rgba(0, 0, 0, 0.55),
+    0 0 28px rgba(245, 184, 0, 0.28),
+    inset 0 0 26px rgba(15, 23, 42, 0.08);
+  overflow: visible;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 0.35s ease-out, box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+  z-index: 1;
+  outline: none;
+}
+.mvr-portrait-circle:hover,
+.mvr-portrait-circle:focus-within {
+  box-shadow:
+    0 30px 66px rgba(0, 0, 0, 0.62),
+    0 0 42px rgba(245, 184, 0, 0.45),
+    inset 0 0 26px rgba(15, 23, 42, 0.08);
+}
+.mvr-portrait-circle:focus-visible {
+  outline: 2px solid #f5b800;
+  outline-offset: 8px;
+}
+/* Keeps bottom torso clipped neatly along lower yellow circle arc while letting upper area overflow unclipped */
+.mvr-circle-pop-stage {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 136%;
+  border-radius: 0 0 50% 50% / 0 0 36.7647% 36.7647%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.mvr-circle-portrait-img {
+  height: 73%;
+  width: auto;
+  max-width: 92%;
+  object-fit: contain;
+  object-position: bottom center;
+  transform-origin: bottom center;
+  transform: scale(1);
+  transition:
+    transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 10px 20px rgba(15, 23, 42, 0.2));
+  will-change: transform;
+  user-select: none;
+}
+.mvr-portrait-circle:hover .mvr-circle-portrait-img,
+.mvr-portrait-circle:focus-within .mvr-circle-portrait-img {
+  transform: scale(1.14);
+  filter: drop-shadow(0 14px 28px rgba(7, 13, 30, 0.34));
+}
+.mvr-portrait-caption {
+  position: relative;
+  z-index: 5;
+  margin-top: -22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 7px 20px 9px;
+  background: rgba(7, 13, 30, 0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 184, 0, 0.34);
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+.mvr-portrait-caption > span {
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  color: #f5b800;
+  margin-bottom: 1px;
+  font-weight: 600;
+}
+.mvr-portrait-caption strong {
+  font-size: 1.75rem;
+  line-height: 1.1;
+  font-weight: 400;
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #ffffff;
+}
+.mvr-portrait-caption small {
+  font-size: 0.54rem;
+  letter-spacing: 0.22em;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+/* Jarvis Hero Card */
+.mvr-jarvis-card {
+  position: relative;
+  margin-top: 14px;
+  width: min(390px, 100%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: rgba(13, 23, 49, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(245, 184, 0, 0.3);
+  border-radius: 8px;
+  color: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.mvr-jarvis-card:hover {
+  transform: translateY(-4px);
+  border-color: #f5b800;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6), 0 0 25px rgba(245, 184, 0, 0.25);
+}
+.mvr-jarvis-card > span:last-child {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+.mvr-jarvis-card small {
+  color: #f5b800;
+  font-size: 0.5rem;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+}
+.mvr-jarvis-card strong {
+  font: 1.1rem 'Outfit', sans-serif;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mvr-jarvis-card strong > span {
+  margin-left: auto;
+  color: #f5b800;
+}
+.mvr-jarvis-card em {
+  font-size: 0.65rem;
+  font-style: normal;
+  color: #94a3b8;
+}
+.mvr-jarvis-mini-orb {
+  display: block;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle, rgba(245, 184, 0, 0.3) 0%, #152549 65%);
+  box-shadow: 0 0 22px rgba(245, 184, 0, 0.3);
+}
+.mvr-jarvis-mini-orb i {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #f5b800;
+  border-radius: 50%;
+  transform: rotateY(55deg) rotateZ(20deg);
+  animation: mvr-orbit 9s linear infinite;
+}
+.mvr-jarvis-mini-orb i:nth-child(2) {
+  animation-delay: -3s;
+}
+.mvr-jarvis-mini-orb i:nth-child(3) {
+  animation-delay: -6s;
+}
+
+/* Hero Footer Navigation */
+.mvr-hero-footer {
+  max-width: 1235px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 25px;
+  padding-bottom: 29px;
+  margin-top: 10px;
+  gap: 30px;
+}
+.mvr-hero-footer > a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-size: 0.76rem;
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+.mvr-hero-footer > a > span:first-child {
+  font: 0.6rem monospace;
+  color: #f5b800;
+}
+.mvr-hero-footer i {
+  font-style: normal;
+  color: #f5b800;
+  margin-left: auto;
+}
+.mvr-hero-footer a:hover {
+  color: #ffffff;
+}
+.mvr-hero-footer .mvr-scroll-link {
+  font-size: 0.5rem;
+  letter-spacing: 0.16em;
+  margin-left: 20px;
+  color: #cbd5e1;
+}
+.mvr-scroll-link span {
+  font-size: 1.4rem;
+  color: #f5b800;
+}
+
+/* --------------------------------------------------------------------------
+   DARK NAVY MAIN BACKGROUND FOR ALL WEBSITE SECTIONS
+   -------------------------------------------------------------------------- */
+.premium-site main > section:not(#hero) {
+  scroll-margin-top: 90px;
+}
+
+/* Seamless alternating dark navy backgrounds */
+.premium-site .achievements-section {
+  background: #070d1e;
+  padding: 46px 0 52px;
+}
+.premium-site .achievements-section .section-header {
+  margin-bottom: 22px;
+}
+.premium-site .services-section {
+  background: #0a1226;
+  padding: 48px 0 54px;
+}
+.premium-site .services-section .section-header {
+  margin-bottom: 22px;
+}
+.premium-site .events-section {
+  background: #0a1226;
+  padding: 50px 0 56px;
+}
+.premium-site .events-section .section-header {
+  margin-bottom: 22px;
+}
+.premium-site .availability-section {
+  background: #070d1e;
+  padding: 38px 0 44px;
+}
+.premium-site .availability-section .section-header,
+.premium-site .booking-section .section-header,
+.premium-site .contact-section .section-header {
+  margin-bottom: 16px;
+}
+.premium-site .booking-section {
+  background: #0a1226;
+  padding: 38px 0 44px;
+}
+.premium-site .media-section {
+  background: #070d1e;
+  padding: 60px 0 68px;
+}
+.premium-site .about-section {
+  background: #0a1226;
+  padding: 52px 0 58px;
+}
+.premium-site .about-story-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.premium-site .about-story-col > .section-tag {
+  align-self: flex-start;
+}
+.premium-site .about-lead {
+  color: #f8fafc !important;
+  font-size: 1.05rem !important;
+  font-weight: 500 !important;
+  line-height: 1.75 !important;
+  margin-bottom: 14px !important;
+  text-align: left;
+}
+.premium-site .about-text {
+  color: #cbd5e1 !important;
+  font-size: 0.98rem !important;
+  line-height: 1.75 !important;
+  margin-bottom: 14px !important;
+  text-align: left;
+}
+.premium-site .about-text:last-of-type {
+  margin-bottom: 22px !important;
+}
+
+.about-degrees-pill {
+  display: inline-block;
+  margin-left: 12px;
+  padding: 4px 12px;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #FDE047;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+
+.about-roles-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 20px;
+}
+
+.about-role-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 14px;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #F59E0B;
+  transition: all 0.2s ease;
+}
+
+.about-role-pill:hover {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.5);
+  transform: translateY(-1px);
+}
+.premium-site .contact-section {
+  background: #070d1e;
+  padding: 52px 0 76px;
+}
+.premium-site .bookstore-section {
+  background: #070d1e;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Section Headers & Highlighted Headings */
+.premium-site .section-header {
+  margin-bottom: 48px;
+}
+.premium-site .section-title {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em;
+}
+.premium-site .section-title em,
+.premium-site .section-title .highlight,
+.premium-site .section-title .highlight-gold {
+  background: var(--mvr-gradient-text) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  font-style: normal;
+  display: inline-block;
+}
+.premium-site .section-subtitle {
+  color: #94a3b8 !important;
+  text-shadow: none !important;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* Section Tags */
+.premium-site :is(.section-tag, .section-tag-sage, .bookstore-eyebrow) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(245, 184, 0, 0.15) 0%, rgba(255, 152, 0, 0.06) 100%) !important;
+  border: 1px solid rgba(245, 184, 0, 0.35) !important;
+  color: #f5b800 !important;
+  border-radius: 9999px !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.14em !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  padding: 6px 18px !important;
+  margin-bottom: 14px !important;
+}
+
+/* --------------------------------------------------------------------------
+   DARK NAVY CARDS & ELEVATED SURFACES
+   -------------------------------------------------------------------------- */
+.premium-site :is(.service-card, .stat-card, .event-card, .pillar-card, .about-card, .media-card) {
+  background: #0f1c3d !important;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35) !important;
+  color: #cbd5e1;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+}
+.premium-site :is(.service-card, .stat-card, .event-card, .pillar-card, .about-card, .media-card):hover {
+  background: #14234b !important;
+  border-color: rgba(245, 184, 0, 0.45) !important;
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5), 0 0 24px rgba(245, 184, 0, 0.15) !important;
+}
+
+.premium-site :is(.service-title, .event-title, .pillar-title, .about-card-title, .book-title) {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+.premium-site .service-description,
+.premium-site .event-desc,
+.premium-site .pillar-desc {
+  color: #94a3b8;
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+   IMPORTANT ICONS: Featuring the Signature Gradient!
+   -------------------------------------------------------------------------- */
+.premium-site :is(
+  .service-icon-box,
+  .stat-icon-bubble,
+  .pillar-icon-box,
+  .contact-icon-bubble,
+  .feature-icon-box
+) {
+  background: var(--mvr-gradient) !important;
+  color: #070d1e !important;
+  box-shadow: 0 4px 18px rgba(245, 184, 0, 0.35) !important;
+  border: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.premium-site :is(
+  .service-icon-box,
+  .stat-icon-bubble,
+  .pillar-icon-box,
+  .contact-icon-bubble,
+  .feature-icon-box
+) svg {
+  stroke: #070d1e !important;
+}
+
+/* Stat Numbers: Gradient Headline */
+.premium-site .stat-number {
+  background: var(--mvr-gradient-text) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  font-weight: 800 !important;
+  font-size: 1.9rem;
+}
+.premium-site .stat-suffix {
+  color: #f5b800;
+}
+.premium-site .stat-label {
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .premium-site .achievements-section {
+    padding: 38px 0 44px;
+  }
+  .premium-site .stat-number {
+    font-size: 1.55rem;
+  }
+  .premium-site .stat-label {
+    font-size: 0.78rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   PRIMARY BUTTONS: The Signature Gradient Everywhere
+   -------------------------------------------------------------------------- */
+.premium-site :is(
+  .btn-primary,
+  .btn-mvr-primary,
+  .btn-submit-booking,
+  .btn-confirm-book,
+  .btn-buy-books-hero,
+  .bookstore-btn-primary,
+  .btn-reserve-selected-date,
+  .btn-submit-login,
+  .btn-contact-submit,
+  .btn-cart-checkout,
+  .checkout-btn-pay,
+  .btn-admin-submit
+) {
+  background: var(--mvr-gradient) !important;
+  color: #070d1e !important;
+  font-weight: 700 !important;
+  border: none !important;
+  box-shadow: var(--mvr-gradient-glow) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease !important;
+  cursor: pointer;
+}
+
+.premium-site :is(
+  .btn-primary,
+  .btn-mvr-primary,
+  .btn-submit-booking,
+  .btn-confirm-book,
+  .btn-buy-books-hero,
+  .bookstore-btn-primary,
+  .btn-reserve-selected-date,
+  .btn-submit-login,
+  .btn-contact-submit,
+  .btn-cart-checkout,
+  .checkout-btn-pay,
+  .btn-admin-submit
+):hover:not(:disabled) {
+  background: var(--mvr-gradient-hover) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 30px rgba(245, 184, 0, 0.5) !important;
+}
+
+/* Service Actions / Links */
+.premium-site .service-learn-more-btn {
+  color: #f5b800;
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+}
+.premium-site .service-learn-more-btn:hover {
+  color: #ffd043;
+  transform: translateX(4px);
+}
+.premium-site .service-quick-book-link {
+  color: #94a3b8;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.premium-site .service-quick-book-link:hover {
+  color: #f5b800;
+}
+
+/* --------------------------------------------------------------------------
+   ACTIVE CATEGORY PILLS & TABS: With Gradient
+   -------------------------------------------------------------------------- */
+.premium-site :is(.bookstore-cat-pill.active, .btn-subtab.active, .auth-mode-tab.active) {
+  background: var(--mvr-gradient) !important;
+  color: #070d1e !important;
+  font-weight: 700 !important;
+  border: none !important;
+  box-shadow: 0 4px 16px rgba(245, 184, 0, 0.35) !important;
+}
+
+/* --------------------------------------------------------------------------
+   BOOKING & AVAILABILITY ON DARK NAVY
+   -------------------------------------------------------------------------- */
+.premium-site .booking-card-wrapper {
+  background: #0f1c3d !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5) !important;
+  border-radius: 14px;
+}
+.premium-site .booking-card-wrapper .form-label {
+  color: #cbd5e1 !important;
+  font-weight: 500;
+}
+.premium-site .contact-form-card .form-label,
+.premium-site .contact-section .form-label {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+}
+.premium-site .form-control,
+.premium-site input,
+.premium-site select,
+.premium-site textarea {
+  background: #091228 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  border-radius: 6px;
+}
+.premium-site .form-control:focus,
+.premium-site input:focus,
+.premium-site select:focus,
+.premium-site textarea:focus {
+  border-color: #f5b800 !important;
+  box-shadow: 0 0 0 3px rgba(245, 184, 0, 0.25) !important;
+  outline: none;
+}
+.premium-site .availability-preview-box,
+.premium-site .calendar-wrapper {
+  background: #0f1c3d;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   FLOATING VOICE ASSISTANT (JARVIS)
+   -------------------------------------------------------------------------- */
+.premium-site .floating-assistant-btn.floating-assistant-jarvis {
+  background: linear-gradient(135deg, #101c3d 0%, #070d1e 100%) !important;
+  border: 2px solid #f5b800 !important;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6), 0 0 25px rgba(245, 184, 0, 0.35) !important;
+}
+.premium-site .assistant-btn-label-jarvis .jarvis-title {
+  background: var(--mvr-gradient-text) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 700;
+}
+.premium-site .assistant-panel.s2s-gemini-panel {
+  background: #091228 !important;
+  border: 1px solid rgba(245, 184, 0, 0.4) !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 30px rgba(245, 184, 0, 0.2) !important;
+}
+
+/* Motion control */
+.mvr-motion-control {
+  position: fixed;
+  bottom: 22px;
+  left: 22px;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(13, 23, 49, 0.92);
+  border: 1px solid rgba(245, 184, 0, 0.35);
+  border-radius: 5px;
+  color: #eee9da;
+  padding: 10px 12px;
+  font-size: 0;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  min-width: 36px;
+  min-height: 36px;
+  transition: all 0.2s ease;
+}
+.mvr-motion-control:hover,
+.mvr-motion-control:focus-visible {
+  font-size: 0.65rem;
+  gap: 9px;
+  border-color: #f5b800;
+}
+.mvr-motion-control:disabled {
+  cursor: default;
+}
+.mvr-motion-control > span {
+  color: var(--mvr-gold);
+  font-size: 0.75rem;
+}
+
+/* Layout helpers */
+.premium-site .form-grid-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.premium-site .form-group {
+  min-width: 0;
+}
+.premium-site .form-control {
+  min-width: 0;
+  width: 100%;
+}
+.mvr-reveal-pending {
+  opacity: 0.25;
+  transform: translateY(24px);
+}
+.mvr-revealed {
+  animation: mvr-reveal 0.75s ease both;
+}
+
+@keyframes mvr-reveal {
+  from {
+    opacity: 0.25;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mvr-orbit {
+  to {
+    transform: rotateY(55deg) rotateZ(380deg);
+  }
+}
+
+html[data-mvr-motion="off"] {
+  scroll-behavior: auto;
+}
+html[data-mvr-motion="off"] .premium-site *,
+html[data-mvr-motion="off"] .premium-site *::before,
+html[data-mvr-motion="off"] .premium-site *::after {
+  animation: none !important;
+  transition: none !important;
+}
+html[data-mvr-motion="off"] .mvr-portrait-circle {
+  transform: none;
+}
+html[data-mvr-motion="off"] .mvr-reveal-pending {
+  opacity: 1;
+  transform: none;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE MEDIA QUERIES
+   -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  .premium-site .desktop-nav {
+    gap: 11px;
+  }
+  .premium-site .navbar-header .navbar-container {
+    gap: 18px;
+    padding-inline: 24px;
+  }
+  .premium-site .brand-mvr-details,
+  .premium-site .brand-mvr-divider {
+    display: none;
+  }
+  .mvr-hero-footer {
+    margin-inline: 5%;
+    width: 90%;
+    gap: 22px;
+  }
+  .mvr-orbital-canvas {
+    inset: -50px 0 -20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .premium-site .desktop-nav {
+    display: none;
+  }
+  .premium-site .mobile-toggle-btn {
+    display: inline-flex;
+  }
+  .premium-site .mobile-nav-drawer.open {
+    display: block;
+  }
+  .mvr-hero-copy h1 {
+    font-size: clamp(3.4rem, 6.7vw, 5rem);
+  }
+  .mvr-hero-layout {
+    gap: 16px;
+    min-height: 520px;
+  }
+  .mvr-portrait-stage {
+    min-height: 420px;
+    padding-top: 28px;
+  }
+  .mvr-portrait-circle {
+    width: 335px;
+  }
+  .mvr-jarvis-card {
+    padding: 13px 16px;
+    gap: 12px;
+    width: min(360px, 100%);
+  }
+  .mvr-jarvis-card strong > span {
+    margin-left: auto;
+  }
+  .mvr-portrait-caption strong {
+    font-size: 1.55rem;
+  }
+  .mvr-hero-footer {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .mvr-hero-footer .mvr-scroll-link {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .mvr-premium-hero {
+    padding-top: 105px;
+  }
+  .mvr-hero-layout {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 7%;
+    gap: 0;
+  }
+  .mvr-hero-copy {
+    width: 100%;
+    padding: 12px 0 18px;
+  }
+  .mvr-kicker {
+    font-size: 0.53rem;
+    letter-spacing: 0.12em;
+    margin-bottom: 22px;
+  }
+  .mvr-hero-copy h1 {
+    font-size: clamp(3.25rem, 12vw, 5.2rem);
+  }
+  .mvr-hero-actions {
+    margin-top: 24px;
+  }
+  .mvr-hero-description {
+    font-size: 0.85rem;
+    margin: 22px 0;
+  }
+  .mvr-desktop-break {
+    display: none;
+  }
+  .mvr-button {
+    min-height: 48px;
+    padding: 12px 15px;
+    font-size: 0.76rem;
+    gap: 10px;
+  }
+  .mvr-hero-language {
+    margin-top: 19px;
+    letter-spacing: 0.07em;
+    font-size: 0.48rem;
+  }
+  .mvr-hero-language > span:last-child {
+    font-size: 0.7rem;
+  }
+  .mvr-story-link {
+    margin-top: 22px;
+    font-size: 0.71rem;
+  }
+  .mvr-portrait-stage {
+    width: 100%;
+    max-width: 400px;
+    min-height: auto;
+    padding-top: 44px;
+    padding-bottom: 10px;
+    margin: 12px auto 0;
+  }
+  .mvr-portrait-circle {
+    width: min(315px, 84vw);
+  }
+  .mvr-circle-portrait-img {
+    transform: scale(1.08);
+  }
+  .mvr-orbital-canvas {
+    inset: -40px 0 -20px;
+  }
+  .mvr-jarvis-card {
+    width: 100%;
+    padding: 14px 16px;
+  }
+  .mvr-portrait-caption strong {
+    font-size: 1.65rem;
+  }
+  .mvr-hero-footer {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 10px;
+  }
+  .mvr-hero-footer > a {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .premium-site .navbar-header {
+    padding-block: 12px;
+  }
+  .premium-site .navbar-actions {
+    gap: 8px;
+  }
+  .premium-site .btn-pill-nav {
+    padding: 9px 12px;
+    font-size: 0.72rem;
+  }
+  .premium-site .btn-login-nav {
+    padding: 9px;
+  }
+  .premium-site .btn-login-nav > span:not(.nav-online-dot) {
+    display: none;
+  }
+  .mvr-motion-control {
+    bottom: 12px;
+    left: 10px;
+    padding: 8px;
+  }
+  .premium-site .form-grid-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .premium-site .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .premium-site .about-lead,
+  .premium-site .about-text {
+    text-align: left !important;
+  }
+  .premium-site .about-cta-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .premium-site .about-cta-row .btn {
+    white-space: normal;
+    text-align: center;
+    width: 100%;
+    justify-content: center;
+  }
+  .premium-site .booking-card-wrapper {
+    padding: 18px 14px;
+  }
+  .premium-site .date-field-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .premium-site .btn-inline-check-avail {
+    padding-left: 0;
+  }
+  .premium-site .section-title {
+    font-size: clamp(1.6rem, 6vw, 2.05rem);
+  }
+  .premium-site :is(.availability-section, .booking-section, .about-section, .contact-section) {
+    padding: 34px 0 42px;
+  }
+  .premium-site .contact-section {
+    padding-bottom: 84px;
+  }
+}
+
+@media (max-width: 430px) {
+  .premium-site .brand-mvr-acronym {
+    font-size: 1.65rem;
+  }
+  .premium-site .brand-mvr-first,
+  .premium-site .brand-mvr-last {
+    font-size: 0.56rem;
+    letter-spacing: 0.08em;
+  }
+  .premium-site .btn-pill-nav {
+    padding: 8px 10px;
+    font-size: 0.7rem;
+  }
+  .mvr-hero-copy h1 {
+    font-size: clamp(2.6rem, 11.5vw, 3.6rem);
+  }
+  .mvr-hero-actions {
+    gap: 10px;
+  }
+  .mvr-button {
+    width: 100%;
+    justify-content: center;
+  }
+  .mvr-portrait-stage {
+    min-height: auto;
+    padding-top: 40px;
+  }
+  .mvr-portrait-circle {
+    width: min(290px, 82vw);
+  }
+  .mvr-jarvis-card {
+    width: 100%;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+  .mvr-jarvis-mini-orb {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 374px) {
+  .premium-site .mvr-brand {
+    margin-right: 4px;
+  }
+  .premium-site .brand-logo-mvr {
+    gap: 7px;
+  }
+  .premium-site .brand-mvr-divider {
+    height: 22px;
+  }
+  .premium-site .btn-pill-nav {
+    padding: 7px 8px;
+    font-size: 0.66rem;
+  }
+  .mvr-hero-copy h1 {
+    font-size: clamp(2.25rem, 11vw, 2.75rem);
+  }
+  .mvr-portrait-circle {
+    width: min(264px, 82vw);
+  }
+}
+
+@media (hover: none) {
+  .mvr-circle-portrait-img {
+    transform: scale(1.09);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mvr-portrait-circle {
+    transform: none;
+  }
+  .mvr-reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+}

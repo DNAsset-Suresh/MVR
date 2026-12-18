@@ -1,0 +1,29 @@
+{
+  "name": "inspireup-server",
+  "version": "1.0.0",
+  "description": "InspireUp Backend API with Gemini AI and PostgreSQL Booking Engine",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch-path=src src/server.js",
+    "test": "node --test-concurrency=1 --test",
+    "test:server": "node --test-concurrency=1 --test",
+    "db:migrate": "node src/db/migrate.js",
+    "db:status": "node src/db/status.js"
+  },
+  "dependencies": {
+    "@google-cloud/speech": "^8.2.0",
+    "@google-cloud/text-to-speech": "^7.2.0",
+    "@google/genai": "^2.30.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.1",
+    "nodemailer": "^10.6.0",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0"
+  }
+}

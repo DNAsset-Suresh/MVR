@@ -1,0 +1,27 @@
+{
+  "name": "inspireup-project",
+  "version": "1.0.0",
+  "description": "InspireUp - Motivational Speaker Platform with Tamil AI Voice Assistant",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.js",
+    "start": "node dev.js",
+    "dev:all": "node dev.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:client": "npm --prefix frontend run dev",
+    "dev:server": "npm --prefix backend run dev",
+    "build": "npm --prefix frontend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:client": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend run lint",
+    "test:backend": "npm --prefix backend run test",
+    "test:client": "npm --prefix frontend run lint",
+    "test:server": "npm --prefix backend run test",
+    "test": "npm run test:backend"
+  },
+  "dependencies": {
+    "nodemailer": "^10.3.1"
+  }
+}

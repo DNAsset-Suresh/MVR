@@ -1,0 +1,179 @@
+/* ==========================================================================
+   MVR Official Website — 3D Cinematic Intro Overlay
+   Full-screen Three.js scene layer with seamless golden transition to Hero
+   ========================================================================== */
+
+.mvr-cinematic-intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #030816;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: auto;
+  user-select: none;
+}
+
+.mvr-cinematic-intro-overlay.is-exiting {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mvr-intro-webgl-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.mvr-intro-webgl-host canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Controlled Golden Lens-Flare & V-Center Transition Bloom */
+.mvr-intro-flare-bloom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  background:
+    radial-gradient(circle at 50% 50%,
+      rgba(255, 252, 240, 1) 0%,
+      rgba(255, 224, 138, 0.92) 18%,
+      rgba(245, 184, 0, 0.48) 42%,
+      rgba(10, 17, 40, 0) 75%);
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.mvr-intro-anamorphic-streak {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140vw;
+  height: 6px;
+  transform: translate(-50%, -50%) scaleX(0.2);
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(245, 184, 0, 0.35) 24%,
+    rgba(255, 248, 220, 0.95) 50%,
+    rgba(245, 184, 0, 0.35) 76%,
+    transparent 100%
+  );
+  filter: blur(4px);
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+/* Subtle Skip Intro Control */
+.mvr-intro-skip-btn {
+  position: fixed;
+  bottom: clamp(18px, 3.5vh, 30px);
+  right: clamp(16px, 3vw, 32px);
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  background: rgba(10, 17, 40, 0.62);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(230, 186, 92, 0.34);
+  border-radius: 9999px;
+  color: rgba(241, 245, 249, 0.88);
+  font-family: var(--font-body, system-ui, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.mvr-intro-skip-btn:hover,
+.mvr-intro-skip-btn:focus-visible {
+  background: rgba(245, 184, 0, 0.16);
+  border-color: rgba(245, 184, 0, 0.78);
+  color: #ffffff;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* Lightweight Fallback (when WebGL is unavailable or reduced-motion is enabled) */
+.mvr-intro-fallback-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(30, 64, 175, 0.28) 0%, rgba(3, 8, 22, 0.98) 65%),
+    #030816;
+}
+
+.mvr-intro-fallback-logo {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: clamp(3.4rem, 11vw, 6.5rem);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 44%, #e6ba5c 68%, #f8fafc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 12px 32px rgba(245, 184, 0, 0.25));
+  animation: mvrFallbackZoom 1.8s cubic-bezier(0.85, 0, 0.15, 1) forwards;
+}
+
+.mvr-intro-fallback-logo.reduced {
+  animation: none;
+}
+
+@keyframes mvrFallbackZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  28% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(4.2);
+  }
+}
+
+@media (max-width: 640px) {
+  .mvr-intro-tagline {
+    letter-spacing: 0.22em;
+    bottom: 72px;
+  }
+  .mvr-intro-skip-btn {
+    padding: 7px 14px;
+    font-size: 0.74rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mvr-intro-fallback-logo {
+    animation: none !important;
+  }
+  .mvr-cinematic-intro-overlay {
+    transition: opacity 0.1s ease;
+  }
+}
